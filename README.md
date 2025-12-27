@@ -1,0 +1,1 @@
+This code represent the project management system by calculating project time, employees working on projects, skills required for each project, managing employee working hours, and hiring more employee based on time and workload factor.
